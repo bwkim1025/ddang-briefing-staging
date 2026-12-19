@@ -5,16 +5,64 @@
     {
       "date": "2026-12-19",
       "feed": "study",
-      "title": "땡이네 공부 시험 샘플 이천이십육 년 십이월 십구 일",
+      "title": "EMPA-KIDNEY에서 읽는 절대 차이와 위험비",
       "guid": "staging-study-2026-12-19",
       "audio": "audio/2026-12-19-study.mp3",
       "episode": "episodes/2026-12-19-study.md",
       "items": "episodes/2026-12-19-study.items.json",
-      "bytes": 311729,
-      "durationSec": 31.1,
-      "pubDate": "2026-12-19T09:10:00+09:00",
-      "smokeTest": true,
-      "builtAt": "2026-12-19T18:50:46+09:00"
+      "script": "episodes/2026-12-19-study.script.txt",
+      "bytes": 3557485,
+      "durationSec": 355.7,
+      "pubDate": "2026-12-19T22:42:59+09:00",
+      "smokeTest": false,
+      "pipeline": "3.1",
+      "appFormat": true,
+      "sourceVersion": "v2",
+      "manualHandoff": true,
+      "countsAsUnattendedSuccess": false,
+      "claudeGate": "Claude 판정 '통과' (검토본 sha256 2c8941974c9b…, 원고와 일치)",
+      "listenItems": [
+        {
+          "n": 1,
+          "id": "item-NEPHROLOGY-0",
+          "title": "복합 결과가 좋아지면 심혈관 사망도 줄었을까?",
+          "covered": true,
+          "subject": "신장내과"
+        },
+        {
+          "n": "Q1",
+          "id": "self-check",
+          "title": "복습 문제 1",
+          "covered": true
+        }
+      ],
+      "images": [
+        {
+          "path": "assets/illustrations/study-2026-12-19-v3-01-empa-design.png",
+          "sourceFile": "study_2026-12-19_v3_01_empa_design.png",
+          "sha256": "c7178faeb59070a3e6169719a596a8b312eed2ef266da5fc7642096b9ece77cd",
+          "bytes": 315899,
+          "placement": "환자군·연구 설계",
+          "reviewVerdict": "통과"
+        },
+        {
+          "path": "assets/illustrations/study-2026-12-19-v3-02-empa-outcomes-hr.png",
+          "sourceFile": "study_2026-12-19_v3_02_empa_outcomes_hr.png",
+          "sha256": "ea54041047c48892f97ceb6b054d913ba562d92d796ed73984b5e77b46e5ead8",
+          "bytes": 272374,
+          "placement": "주요 결과 그래프",
+          "reviewVerdict": "통과"
+        },
+        {
+          "path": "assets/illustrations/study-2026-12-19-v3-03-empa-interpretation.png",
+          "sourceFile": "study_2026-12-19_v3_03_empa_interpretation.png",
+          "sha256": "88c4f48940d6b901a735aee14b70a6c00a192ac74f033ae90d6977d69458694c",
+          "bytes": 470509,
+          "placement": "after-self-check",
+          "reviewVerdict": "통과"
+        }
+      ],
+      "builtAt": "2026-12-19T22:42:59+09:00"
     },
     {
       "date": "2026-12-19",
@@ -47,6 +95,6 @@
       "builtAt": "2026-12-19T21:02:29+09:00"
     }
   ],
-  "updatedAt": "2026-12-19T21:02:29+09:00",
+  "updatedAt": "2026-12-19T22:42:59+09:00",
   "baseUrl": "https://bwkim1025.github.io/ddang-briefing-staging/"
 }

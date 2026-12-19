@@ -1,7 +1,7 @@
 {
   "staging": true,
   "note": "운영안 3.1 시험 전용. 피드별 내용은 실제 앱 assets/podcast-listen.json 스키마와 같다. 챕터 start 는 첫 항목만 0.0 이고 나머지는 측정하지 않아 null.",
-  "updatedAt": "2026-12-19T21:02:29+09:00",
+  "updatedAt": "2026-12-19T22:42:59+09:00",
   "feeds": {
     "news": {
       "kind": "news",
@@ -70,55 +70,67 @@
       "listenBase": "https://bwkim1025.github.io/ddang-briefing-staging/audio",
       "episode": {
         "date": "2026-12-19",
-        "title": "땡이네 공부 시험 샘플 이천이십육 년 십이월 십구 일",
+        "title": "EMPA-KIDNEY에서 읽는 절대 차이와 위험비",
         "audio": "https://bwkim1025.github.io/ddang-briefing-staging/audio/2026-12-19-study.mp3",
-        "durationSec": 31,
+        "durationSec": 356,
         "chapters": [
           {
             "start": 0.0,
-            "title": "샘플: 규칙적인 걷기",
-            "id": "item-UNKNOWN-0",
-            "group": "UNKNOWN",
-            "label": "생활습관"
+            "title": "복합 결과가 좋아지면 심혈관 사망도 줄었을까?",
+            "id": "item-NEPHROLOGY-0",
+            "group": "NEPHROLOGY",
+            "label": "신장내과"
           }
         ],
         "items": [
           {
             "n": 1,
-            "id": "item-UNKNOWN-0",
-            "title": "샘플: 규칙적인 걷기",
+            "id": "item-NEPHROLOGY-0",
+            "title": "복합 결과가 좋아지면 심혈관 사망도 줄었을까?",
             "covered": true,
-            "subject": "생활습관"
+            "subject": "신장내과"
+          },
+          {
+            "n": "Q1",
+            "id": "self-check",
+            "title": "복습 문제 1",
+            "covered": true
           }
         ],
-        "bytes": 311729,
+        "bytes": 3557485,
         "appEpisode": "https://bwkim1025.github.io/ddang-briefing-staging/episodes/2026-12-19-study.md"
       },
       "episodes": {
         "2026-12-19": {
           "date": "2026-12-19",
-          "title": "땡이네 공부 시험 샘플 이천이십육 년 십이월 십구 일",
+          "title": "EMPA-KIDNEY에서 읽는 절대 차이와 위험비",
           "audio": "https://bwkim1025.github.io/ddang-briefing-staging/audio/2026-12-19-study.mp3",
-          "durationSec": 31,
+          "durationSec": 356,
           "chapters": [
             {
               "start": 0.0,
-              "title": "샘플: 규칙적인 걷기",
-              "id": "item-UNKNOWN-0",
-              "group": "UNKNOWN",
-              "label": "생활습관"
+              "title": "복합 결과가 좋아지면 심혈관 사망도 줄었을까?",
+              "id": "item-NEPHROLOGY-0",
+              "group": "NEPHROLOGY",
+              "label": "신장내과"
             }
           ],
           "items": [
             {
               "n": 1,
-              "id": "item-UNKNOWN-0",
-              "title": "샘플: 규칙적인 걷기",
+              "id": "item-NEPHROLOGY-0",
+              "title": "복합 결과가 좋아지면 심혈관 사망도 줄었을까?",
               "covered": true,
-              "subject": "생활습관"
+              "subject": "신장내과"
+            },
+            {
+              "n": "Q1",
+              "id": "self-check",
+              "title": "복습 문제 1",
+              "covered": true
             }
           ],
-          "bytes": 311729,
+          "bytes": 3557485,
           "appEpisode": "https://bwkim1025.github.io/ddang-briefing-staging/episodes/2026-12-19-study.md"
         }
       }
