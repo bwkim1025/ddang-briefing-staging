@@ -14,7 +14,7 @@
       "durationSec": 31.1,
       "pubDate": "2026-12-19T09:10:00+09:00",
       "smokeTest": true,
-      "builtAt": "2026-12-19T18:49:04+09:00"
+      "builtAt": "2026-12-19T18:50:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -28,9 +28,9 @@
       "durationSec": 30.7,
       "pubDate": "2026-12-19T07:30:00+09:00",
       "smokeTest": true,
-      "builtAt": "2026-12-19T18:49:15+09:00"
+      "builtAt": "2026-12-19T18:50:43+09:00"
     }
   ],
-  "updatedAt": "2026-12-19T18:49:15+09:00",
+  "updatedAt": "2026-12-19T18:50:46+09:00",
   "baseUrl": "https://bwkim1025.github.io/ddang-briefing-staging/"
 }
