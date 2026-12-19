@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>땡이네 뉴스 (시험)</title>
+    <link>https://bwkim1025.github.io/ddang-briefing-staging/</link>
+    <description>운영안 3.0 발행 복구 시험용 뉴스 피드입니다. 운영 피드가 아닙니다.</description>
+    <language>ko-kr</language>
+    <itunes:author>땡이네 뉴스</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="News" />
+    <lastBuildDate>Sat, 19 Dec 2026 07:30:00 +0900</lastBuildDate>
+    <item>
+      <title>땡이네 뉴스 시험 샘플 이천이십육 년 십이월 십구 일</title>
+      <description>2026-12-19 땡이네 뉴스 (시험) 시험 회차</description>
+      <link>https://bwkim1025.github.io/ddang-briefing-staging/episodes/2026-12-19-news.md</link>
+      <enclosure url="https://bwkim1025.github.io/ddang-briefing-staging/audio/2026-12-19-news.mp3" length="307649" type="audio/mpeg" />
+      <guid isPermaLink="false">staging-news-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 07:30:00 +0900</pubDate>
+      <itunes:duration>00:00:31</itunes:duration>
+    </item>
+  </channel>
+</rss>

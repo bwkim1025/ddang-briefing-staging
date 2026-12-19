@@ -1,0 +1,36 @@
+{
+  "staging": true,
+  "note": "운영안 3.0 시험 전용 catalog. 운영 catalog 아님.",
+  "episodes": [
+    {
+      "date": "2026-12-19",
+      "feed": "study",
+      "title": "땡이네 공부 시험 샘플 이천이십육 년 십이월 십구 일",
+      "guid": "staging-study-2026-12-19",
+      "audio": "audio/2026-12-19-study.mp3",
+      "episode": "episodes/2026-12-19-study.md",
+      "items": "episodes/2026-12-19-study.items.json",
+      "bytes": 311729,
+      "durationSec": 31.1,
+      "pubDate": "2026-12-19T09:10:00+09:00",
+      "smokeTest": true,
+      "builtAt": "2026-12-19T18:49:04+09:00"
+    },
+    {
+      "date": "2026-12-19",
+      "feed": "news",
+      "title": "땡이네 뉴스 시험 샘플 이천이십육 년 십이월 십구 일",
+      "guid": "staging-news-2026-12-19",
+      "audio": "audio/2026-12-19-news.mp3",
+      "episode": "episodes/2026-12-19-news.md",
+      "items": "episodes/2026-12-19-news.items.json",
+      "bytes": 307649,
+      "durationSec": 30.7,
+      "pubDate": "2026-12-19T07:30:00+09:00",
+      "smokeTest": true,
+      "builtAt": "2026-12-19T18:49:15+09:00"
+    }
+  ],
+  "updatedAt": "2026-12-19T18:49:15+09:00",
+  "baseUrl": "https://bwkim1025.github.io/ddang-briefing-staging/"
+}
