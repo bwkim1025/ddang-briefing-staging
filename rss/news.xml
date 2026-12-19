@@ -10,13 +10,13 @@
     <itunes:category text="News" />
     <lastBuildDate>Sat, 19 Dec 2026 07:30:00 +0900</lastBuildDate>
     <item>
-      <title>땡이네 뉴스 시험 샘플 이천이십육 년 십이월 십구 일</title>
+      <title>[전달 시험] 미국 증시 연말 시간표</title>
       <description>2026-12-19 땡이네 뉴스 (시험) 시험 회차</description>
       <link>https://bwkim1025.github.io/ddang-briefing-staging/episodes/2026-12-19-news.md</link>
-      <enclosure url="https://bwkim1025.github.io/ddang-briefing-staging/audio/2026-12-19-news.mp3" length="307649" type="audio/mpeg" />
+      <enclosure url="https://bwkim1025.github.io/ddang-briefing-staging/audio/2026-12-19-news.mp3" length="864431" type="audio/mpeg" />
       <guid isPermaLink="false">staging-news-2026-12-19</guid>
       <pubDate>Sat, 19 Dec 2026 07:30:00 +0900</pubDate>
-      <itunes:duration>00:00:31</itunes:duration>
+      <itunes:duration>00:01:26</itunes:duration>
     </item>
   </channel>
 </rss>

@@ -19,18 +19,34 @@
     {
       "date": "2026-12-19",
       "feed": "news",
-      "title": "땡이네 뉴스 시험 샘플 이천이십육 년 십이월 십구 일",
+      "title": "[전달 시험] 미국 증시 연말 시간표",
       "guid": "staging-news-2026-12-19",
       "audio": "audio/2026-12-19-news.mp3",
       "episode": "episodes/2026-12-19-news.md",
       "items": "episodes/2026-12-19-news.items.json",
-      "bytes": 307649,
-      "durationSec": 30.7,
+      "script": "episodes/2026-12-19-news.script.txt",
+      "bytes": 864431,
+      "durationSec": 86.4,
       "pubDate": "2026-12-19T07:30:00+09:00",
-      "smokeTest": true,
-      "builtAt": "2026-12-19T18:50:43+09:00"
+      "smokeTest": false,
+      "pipeline": "3.1",
+      "appFormat": true,
+      "sourceVersion": "v1",
+      "manualHandoff": true,
+      "countsAsUnattendedSuccess": false,
+      "claudeGate": "해당 없음(뉴스)",
+      "listenItems": [
+        {
+          "n": "파이낸셜 1",
+          "cat": "markets",
+          "id": "todays-story",
+          "title": "크리스마스 전날, 나스닥 정규장이 일찍 끝납니다",
+          "covered": true
+        }
+      ],
+      "builtAt": "2026-12-19T21:02:29+09:00"
     }
   ],
-  "updatedAt": "2026-12-19T18:50:46+09:00",
+  "updatedAt": "2026-12-19T21:02:29+09:00",
   "baseUrl": "https://bwkim1025.github.io/ddang-briefing-staging/"
 }
